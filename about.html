@@ -25,6 +25,8 @@ body{margin:0;background:#e4e4e4;color:#111}
 .fr{background:#111;padding:6px}
 .fr img{display:block;filter:grayscale(1) contrast(1.06)}
 .ph{color:#a3241e;font-weight:500}
+.stp{position:absolute;width:150px;cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.12);transition:transform .25s ease}
+.stp:hover{transform:rotate(var(--r)) translateY(-4px)}
 .ft a{color:#111;text-decoration:none}
 .ft a:hover{color:#a3241e}
 </style>
@@ -58,7 +60,7 @@ a:focus-visible{outline:1px solid #a3241e;outline-offset:3px}
 <div></div><a class="logo" href="index.html" aria-label="Minerva Pineda, home"><img src="img/logo.png" alt="Minerva Pineda monogram"></a>
 <div class="mono nv" style="font-size:12px"><a href="index.html">home</a> · <a href="projects.html">projects</a> · <a class="cur" href="about.html">about</a> · <a href="contact.html">contact</a></div></div>
 
-<div style="padding:110px 150px 0"><div style="font:400 58px/1 'Pinyon Script',cursive;margin-bottom:40px">Hi, i'm Minerva</div><div style="column-count:2;column-gap:80px"><p class="tx">I am a first generation student from South East Los Angeles, California. Growing up, I rarely saw someone whose path I could follow, so I set out to become the person I had been looking for. I tried nearly everything, partly out of curiosity and partly in search of the one thing that would feel entirely my own.</p><p class="tx">Long before I had the language for it, that thing was design. I built small inventions for my toys, cut cardboard into whatever I could imagine, and kept a crafting box of saved supplies for fixing the things that bothered me. Much of it was messy, yet it taught me that design often begins with a quiet thought: <i>wait, this could be better.</i></p><p class="tx">That thought followed me to Stanford, where I now study Product Design on the Physical Design and Manufacturing track, with a minor in Mechanical Engineering and a domain in Designing for Biological Futures. I am drawn to the space between people, objects, and systems, and to how thoughtful design can make everyday life more intuitive, accessible, and quietly delightful.</p></div></div>
+<div style="padding:110px 150px 0;display:flex;gap:90px;align-items:flex-start"><div style="flex:1"><div style="font:400 58px/1 'Pinyon Script',cursive;margin-bottom:40px">Hi, i'm Minerva</div><div><p class="tx">I am a first generation student from South East Los Angeles, California. Growing up, I rarely saw someone whose path I could follow, so I set out to become the person I had been looking for. I tried nearly everything, partly out of curiosity and partly in search of the one thing that would feel entirely my own.</p><p class="tx">Long before I had the language for it, that thing was design. I built small inventions for my toys, cut cardboard into whatever I could imagine, and kept a crafting box of saved supplies for fixing the things that bothered me. Much of it was messy, yet it taught me that design often begins with a quiet thought: <i>wait, this could be better.</i></p><p class="tx">That thought followed me to Stanford, where I now study Product Design on the Physical Design and Manufacturing track, with a minor in Mechanical Engineering and a domain in Designing for Biological Futures. I am drawn to the space between people, objects, and systems, and to how thoughtful design can make everyday life more intuitive, accessible, and quietly delightful.</p></div></div><div id="stps" style="position:relative;width:285px;height:668px;flex:none"><img class="stp" src="img/196177c10fb2bfc6e88ec3e738a45ff9.jpg" alt="Photobooth strip of Minerva" style="--r:-5deg;left:0;top:0;transform:rotate(-5deg);z-index:1"><img class="stp" src="img/5a21177d8f7f8284cdddcb6c509d758f.jpg" alt="Second photobooth strip of Minerva" style="--r:4deg;left:95px;top:60px;transform:rotate(4deg);z-index:2"></div></div>
 
 <div style="padding:150px 150px 0">
 <div class="h" style="padding-bottom:12px;border-bottom:1px solid #111;margin:0">EXPERIENCE</div><div class="ex"><span><b>Head of Design / Project Manager / Interior Designer</b> <span class="mut">· evgr.n Café</span></span><span class="dot"></span><span class="mono mut" style="font-size:11px;text-transform:lowercase">current</span></div><div class="ex"><span><b>Production Design Research Intern</b> <span class="mut">· CCRMA, Stanford</span></span><span class="dot"></span><span class="mono mut" style="font-size:11px;text-transform:lowercase">current</span></div><div class="ex"><span><b>Social Media Design &amp; PM Intern</b> <span class="mut">· Flourish AI</span></span><span class="dot"></span><span class="mono mut" style="font-size: 11px; text-transform: lowercase">2024</span></div><div class="ex"><span><b>Materials Research</b> <span class="mut">· Soft Matter Product Design Lab, University of Miami</span></span><span class="dot"></span><span class="mono mut" style="font-size:11px;text-transform:lowercase">2024</span></div><div class="ex"><span><b>Design Lead + Project Manager</b> <span class="mut">· The Design Kids, Stanford</span></span><span class="dot"></span><span class="mono mut" style="font-size:11px;text-transform:lowercase">2024–2026</span></div></div>
@@ -106,7 +108,17 @@ document.addEventListener('mouseleave',function(){d.classList.remove('on')});})(
         i.textContent = open ? '−' : '+';
       });
     }
+    function strips() {
+      var w = document.getElementById('stps');
+      if (!w || w.dataset.ready) return;
+      w.dataset.ready = '1';
+      var z = 2;
+      w.querySelectorAll('.stp').forEach(function (s) {
+        s.addEventListener('click', function () { z += 1; s.style.zIndex = z; });
+      });
+    }
     setTimeout(setup, 60); setTimeout(setup, 600);
+    setTimeout(strips, 60); setTimeout(strips, 600);
   })();
 </script>
 </body>

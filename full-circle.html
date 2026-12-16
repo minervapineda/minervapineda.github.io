@@ -12,7 +12,7 @@ body{margin:0;background:#e4e4e4;color:#111}
 .lbl{width:1440px;margin:0 auto 24px;font:500 13px Inter;letter-spacing:.14em;text-transform:uppercase;color:#777}
 .pg{position:relative;width:1440px;margin:0 auto;background:#fff;box-shadow:0 2px 30px rgba(0,0,0,.08);font-family:Inter,sans-serif;padding-bottom:140px}
 .mono{font-family:'IBM Plex Mono',monospace}
-.nv a{color:#111} .nv .cur::after{content:"*";color:#a3241e;margin-left:2px}
+.nv a{color:#111} .nv .cur::after{content:"*";color:#6a1c30;margin-left:2px}
 .fbio{position:absolute;left:44px;bottom:30px;width:230px;margin:0;font:400 11px/1.65 Inter,sans-serif;color:#1a1a1a;text-align:justify}
 .back{font-size:11px;color:#888;margin-bottom:22px}
 .ti{font:500 56px/1 Inter;letter-spacing:-.02em}
@@ -31,13 +31,13 @@ body{margin:0;background:#e4e4e4;color:#111}
 .ml .v{font-size:13px}
 .ix{display:block;font:400 13px/2 'IBM Plex Mono',monospace;color:#aaa;cursor:pointer;transition:color .2s}
 .ix:hover{color:#b8605a}
-.ix .ia{color:#a3241e;margin-left:3px;opacity:0;transition:opacity .2s}
+.ix .ia{color:#6a1c30;margin-left:3px;opacity:0;transition:opacity .2s}
 .ix.on{color:#111} .ix.on .ia{opacity:1}
 .sec2{padding:70px 0;border-bottom:1px solid #eee}
 .nextp{font-size:12px;text-align:right;padding:90px 150px 0;color:#111}
 .cap{font-size:10.5px;color:#888;margin-top:10px}
 .todo{color:#b8605a;background:#fbf1ef;padding:0 4px;font-family:'IBM Plex Mono',monospace;font-size:.85em}
-.hmw{font-style:italic;color:#a3241e}
+.hmw{font-style:italic;color:#6a1c30}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}
 .ul{margin:0;padding-left:18px;font-size:14px;line-height:1.9;color:#333}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:34px}
@@ -74,16 +74,16 @@ body{margin:0;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 body[data-fit] .pg{overflow:hidden}
 .nv a,.cats a,.w,.cd,.back,.sw,.nextp,.lk{cursor:pointer}
-a:focus-visible{outline:1px solid #a3241e;outline-offset:3px}
+a:focus-visible{outline:1px solid #6a1c30;outline-offset:3px}
 .logo{position:absolute;left:34px;top:18px;z-index:5;display:block;line-height:0;transition:opacity .2s}
 .logo img{height:26px;width:auto}
 .logo:hover{opacity:.6}
 .nextp{display:block;color:#111}
-.nextp:hover{color:#a3241e}
+.nextp:hover{color:#6a1c30}
 .back{display:inline-block}
 @media (hover:hover) and (pointer:fine){html.dotcur,html.dotcur *{cursor:none!important}}
 #dotcur{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#111;pointer-events:none;z-index:9999;transform:translate(-50%,-50%) scale(var(--s,1));opacity:0;transition:opacity .15s,background .15s,transform .6s cubic-bezier(.25,.8,.25,1)}
-#dotcur.on{opacity:1} #dotcur.hot{background:#a3241e}
+#dotcur.on{opacity:1} #dotcur.hot{background:#6a1c30}
 </style>
 </head>
 <body>
@@ -104,7 +104,7 @@ a:focus-visible{outline:1px solid #a3241e;outline-offset:3px}
 
 <script>
 (function(){function fit(){var w=document.documentElement.clientWidth,z=Math.min(1,w/1440);document.body.style.zoom=z;if(document.body.hasAttribute('data-fit')){var g=document.querySelector('.pg');if(g){var H=Math.max(700,Math.floor(window.innerHeight/z));g.style.height=H+'px';center(g,H);}}}
-function center(g,H){var els=[].filter.call(g.children,function(c){return !c.matches('.logo,.fbio,.cats,[class*=nv]')&&!c.querySelector('.nv')&&c.textContent.trim()!==''||c.id==='mxFlip'});
+function center(g,H){var els=[].filter.call(g.children,function(c){return !c.matches('.logo,.fbio,.cats,[class*=nv]')&&!c.querySelector('.nv')&&(c.textContent.trim()!==''||c.id==='mxFlip'||!!c.querySelector('img'))});
 var top=1e9,bot=0;els.forEach(function(c){if(c.dataset.t==null){c.dataset.t=c.offsetTop;c.dataset.m=parseFloat(getComputedStyle(c).marginTop)||0;}var t=+c.dataset.t;top=Math.min(top,t);bot=Math.max(bot,t+c.offsetHeight);});
 if(!els.length)return;var reserve=g.querySelector('.cats')?150:90,avail0=80,avail1=H-reserve,delta=Math.max(0,Math.round((avail0+avail1)/2-(top+bot)/2));
 els.forEach(function(c){if(getComputedStyle(c).position==='absolute')c.style.top=(+c.dataset.t+delta)+'px';else c.style.marginTop=(+c.dataset.m+delta)+'px';});}

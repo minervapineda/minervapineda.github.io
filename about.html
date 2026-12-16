@@ -14,7 +14,7 @@ body{margin:0;background:#e4e4e4;color:#111}
 .mono{font-family:'IBM Plex Mono',monospace}
 .nv a{color:#111;text-decoration:none;cursor:pointer}
 .nv a:hover{opacity:.5}
-.nv .cur::after{content:"*";color:#a3241e;margin-left:2px}
+.nv .cur::after{content:"*";color:#6a1c30;margin-left:2px}
 .tx{font-size:15px;line-height:1.75;text-align:justify;margin:0 0 16px}
 .mut{color:#777;font-weight:400}
 .h{font:500 12px Inter;letter-spacing:.16em;margin:0 0 18px}
@@ -24,11 +24,11 @@ body{margin:0;background:#e4e4e4;color:#111}
 .li{font-size:12px;line-height:2}
 .fr{background:#111;padding:6px}
 .fr img{display:block;filter:grayscale(1) contrast(1.06)}
-.ph{color:#a3241e;font-weight:500}
+.ph{color:#6a1c30;font-weight:500}
 .stp{position:absolute;width:150px;cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.12);transition:transform .25s ease}
 .stp:hover{transform:rotate(var(--r)) translateY(-4px)}
 .ft a{color:#111;text-decoration:none}
-.ft a:hover{color:#a3241e}
+.ft a:hover{color:#6a1c30}
 </style>
 
 <style>
@@ -39,16 +39,16 @@ body{margin:0;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 body[data-fit] .pg{overflow:hidden}
 .nv a,.cats a,.w,.cd,.back,.sw,.nextp,.lk{cursor:pointer}
-a:focus-visible{outline:1px solid #a3241e;outline-offset:3px}
+a:focus-visible{outline:1px solid #6a1c30;outline-offset:3px}
 .logo{position:absolute;left:34px;top:18px;z-index:5;display:block;line-height:0;transition:opacity .2s}
 .logo img{height:26px;width:auto}
 .logo:hover{opacity:.6}
 .nextp{display:block;color:#111}
-.nextp:hover{color:#a3241e}
+.nextp:hover{color:#6a1c30}
 .back{display:inline-block}
 @media (hover:hover) and (pointer:fine){html.dotcur,html.dotcur *{cursor:none!important}}
 #dotcur{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#111;pointer-events:none;z-index:9999;transform:translate(-50%,-50%) scale(var(--s,1));opacity:0;transition:opacity .15s,background .15s,transform .6s cubic-bezier(.25,.8,.25,1)}
-#dotcur.on{opacity:1} #dotcur.hot{background:#a3241e}
+#dotcur.on{opacity:1} #dotcur.hot{background:#6a1c30}
 </style>
 </head>
 <body>
@@ -77,7 +77,7 @@ a:focus-visible{outline:1px solid #a3241e;outline-offset:3px}
 
 <script>
 (function(){function fit(){var w=document.documentElement.clientWidth,z=Math.min(1,w/1440);document.body.style.zoom=z;if(document.body.hasAttribute('data-fit')){var g=document.querySelector('.pg');if(g){var H=Math.max(700,Math.floor(window.innerHeight/z));g.style.height=H+'px';center(g,H);}}}
-function center(g,H){var els=[].filter.call(g.children,function(c){return !c.matches('.logo,.fbio,.cats,[class*=nv]')&&!c.querySelector('.nv')&&c.textContent.trim()!==''||c.id==='mxFlip'});
+function center(g,H){var els=[].filter.call(g.children,function(c){return !c.matches('.logo,.fbio,.cats,[class*=nv]')&&!c.querySelector('.nv')&&(c.textContent.trim()!==''||c.id==='mxFlip'||!!c.querySelector('img'))});
 var top=1e9,bot=0;els.forEach(function(c){if(c.dataset.t==null){c.dataset.t=c.offsetTop;c.dataset.m=parseFloat(getComputedStyle(c).marginTop)||0;}var t=+c.dataset.t;top=Math.min(top,t);bot=Math.max(bot,t+c.offsetHeight);});
 if(!els.length)return;var reserve=g.querySelector('.cats')?150:90,avail0=80,avail1=H-reserve,delta=Math.max(0,Math.round((avail0+avail1)/2-(top+bot)/2));
 els.forEach(function(c){if(getComputedStyle(c).position==='absolute')c.style.top=(+c.dataset.t+delta)+'px';else c.style.marginTop=(+c.dataset.m+delta)+'px';});}

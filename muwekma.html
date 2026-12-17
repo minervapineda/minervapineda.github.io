@@ -11,7 +11,7 @@
 body{margin:0;background:#e4e4e4;color:#111}
 .lbl{width:1440px;margin:0 auto 24px;font:500 13px Inter;letter-spacing:.14em;text-transform:uppercase;color:#777}
 .pg{position:relative;width:1440px;margin:0 auto;background:#fff;box-shadow:0 2px 30px rgba(0,0,0,.08);font-family:Inter,sans-serif;padding-bottom:140px}
-.mono{font-family:'IBM Plex Mono',monospace}
+.mono{font-family:Inter,sans-serif}
 .nv a{color:#111} .nv .cur::after{content:"*";color:#6a1c30;margin-left:2px}
 .fbio{position:absolute;left:44px;bottom:30px;width:230px;margin:0;font:400 11px/1.65 Inter,sans-serif;color:#1a1a1a;text-align:justify}
 .back{font-size:11px;color:#888;margin-bottom:22px}
@@ -29,14 +29,14 @@ body{margin:0;background:#e4e4e4;color:#111}
 .side{position:sticky;top:24px}
 .ml{display:flex;flex-direction:column;gap:3px;padding:10px 0;border-bottom:1px solid #f0eee9}
 .ml .v{font-size:13px}
-.ix{display:block;font:400 13px/2 'IBM Plex Mono',monospace;color:#aaa;cursor:pointer;transition:color .2s}
+.ix{display:block;font:400 13px/2 Inter,sans-serif;color:#aaa;cursor:pointer;transition:color .2s}
 .ix:hover{color:#b8605a}
 .ix .ia{color:#6a1c30;margin-left:3px;opacity:0;transition:opacity .2s}
 .ix.on{color:#111} .ix.on .ia{opacity:1}
 .sec2{padding:70px 0;border-bottom:1px solid #eee}
 .nextp{font-size:12px;text-align:right;padding:90px 150px 0;color:#111}
 .cap{font-size:10.5px;color:#888;margin-top:10px}
-.todo{color:#b8605a;background:#fbf1ef;padding:0 4px;font-family:'IBM Plex Mono',monospace;font-size:.85em}
+.todo{color:#b8605a;background:#fbf1ef;padding:0 4px;font-family:Inter,sans-serif;font-size:.85em}
 .hmw{font-style:italic;color:#6a1c30}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}
 .ul{margin:0;padding-left:18px;font-size:14px;line-height:1.9;color:#333}
@@ -92,12 +92,12 @@ a:focus-visible{outline:1px solid #6a1c30;outline-offset:3px}
 #dotcur{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#111;pointer-events:none;z-index:9999;transform:translate(-50%,-50%) scale(var(--s,1));opacity:0;transition:opacity .15s,background .15s,transform .6s cubic-bezier(.25,.8,.25,1)}
 #dotcur.on{opacity:1} #dotcur.hot{background:#6a1c30}
 </style>
-</head>
+<style>[class*=nv]{font-size:14px!important}.kicker,.k{letter-spacing:.14em!important;text-transform:uppercase!important;font-size:10.5px!important}.ex .mono,.tags{color:#8a8782!important;font-variant-numeric:tabular-nums}.li{font-size:13px!important;color:#555!important;line-height:1.9!important}</style></head>
 <body>
 
 <div>
 <div class="lbl">digital · muwekma garden map</div>
-<section class="pg" id="pd2"><div style="display:flex;justify-content:space-between;padding:34px 44px 0"><div></div><a class="logo" href="index.html" aria-label="Minerva Pineda, home"><img src="img/logo.png" alt="Minerva Pineda monogram"></a><div class="mono nv" style="font-size:12px"><a href="index.html">home</a> · <a class="cur" href="projects.html">projects</a> · <a href="about.html">about</a> · <a href="contact.html">contact</a></div></div>
+<section class="pg" id="pd2"><div style="display:flex;justify-content:space-between;padding:34px 44px 0"><div></div><a class="logo" href="index.html" aria-label="Minerva Pineda, home"><img src="img/logo.png" alt="Minerva Pineda monogram"></a><div class="mono nv" style="font-size:12px"><a href="index.html">home</a> · <a class="cur" href="projects.html">projects</a> · <a href="about.html">about</a> · <a href="tidbits.html">tidbits</a> · <a href="contact.html">contact</a></div></div>
 <div style="padding:90px 150px 0"><a class="mono back" href="digital.html">← digital</a><div class="mono kicker">CASE STUDY</div>
 <div style="display:flex;align-items:baseline;gap:22px;margin-top:14px;flex-wrap:wrap"><div class="ti">MUWEKMA GARDEN PLANT MAP</div></div>
 <p class="lede">An interactive plant map and signage that help tribal members and visitors learn the connections between plants, people and place.</p>

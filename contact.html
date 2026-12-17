@@ -11,11 +11,11 @@
 body{margin:0;background:#e4e4e4;color:#111}
 .lbl{width:1440px;margin:0 auto 24px;font:500 13px Inter;letter-spacing:.14em;text-transform:uppercase;color:#777}
 .pg{position:relative;width:1440px;height:900px;margin:0 auto;background:#fff;box-shadow:0 2px 30px rgba(0,0,0,.08);font-family:Inter,sans-serif;overflow:hidden}
-.mono{font-family:'IBM Plex Mono',monospace}
+.mono{font-family:Inter,sans-serif}
 .nv a{color:#111} .nv .cur::after{content:"*";color:#6a1c30;margin-left:2px}
 .fbio{position:absolute;left:44px;bottom:30px;width:230px;margin:0;font:400 11px/1.65 Inter,sans-serif;color:#1a1a1a;text-align:justify}
 .k{font-size:11px;color:#888}
-.todo{color:#b8605a;background:#fbf1ef;padding:0 4px;font-family:'IBM Plex Mono',monospace;font-size:.85em}
+.todo{color:#b8605a;background:#fbf1ef;padding:0 4px;font-family:Inter,sans-serif;font-size:.85em}
 .cr{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid #f0eee9}
 .cr .k{width:90px;flex:none} .cr .dot{flex:1;border-bottom:1px dotted #ccc;transform:translateY(-4px)}
 .cr .v{font-size:14px} .cr a{color:#111;cursor:pointer} .cr a:hover{color:#6a1c30}
@@ -24,7 +24,7 @@ body{margin:0;background:#e4e4e4;color:#111}
 .dy{flex:1;text-align:center;padding:10px 0;border:1px solid #eee;cursor:pointer} .dy .dn{font:500 18px Inter;margin-top:4px}
 .dy.on{border-color:#111} .dy:hover{border-color:#b8605a}
 .slots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.sl{font:400 12px 'IBM Plex Mono',monospace;text-align:center;padding:10px 0;border:1px solid #eee;cursor:pointer} .sl:hover{border-color:#b8605a;color:#b8605a}
+.sl{font:400 12px Inter,sans-serif;text-align:center;padding:10px 0;border:1px solid #eee;cursor:pointer} .sl:hover{border-color:#b8605a;color:#b8605a}
 .btn{display:block;text-align:center;margin-top:24px;padding:12px 0;background:#111;color:#fff;font:500 12px Inter;letter-spacing:.14em;cursor:pointer} .btn:hover{background:#6a1c30}
 </style>
 
@@ -47,13 +47,13 @@ a:focus-visible{outline:1px solid #6a1c30;outline-offset:3px}
 #dotcur{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#111;pointer-events:none;z-index:9999;transform:translate(-50%,-50%) scale(var(--s,1));opacity:0;transition:opacity .15s,background .15s,transform .6s cubic-bezier(.25,.8,.25,1)}
 #dotcur.on{opacity:1} #dotcur.hot{background:#6a1c30}
 </style>
-</head>
+<style>[class*=nv]{font-size:14px!important}.kicker,.k{letter-spacing:.14em!important;text-transform:uppercase!important;font-size:10.5px!important}.ex .mono,.tags{color:#8a8782!important;font-variant-numeric:tabular-nums}.li{font-size:13px!important;color:#555!important;line-height:1.9!important}</style></head>
 <body>
 <script>document.body.setAttribute('data-fit','')</script>
 <div data-fit-marker></div>
 <div>
 <div class="lbl">Contact · new theme</div>
-<section class="pg"><div style="display:flex;justify-content:space-between;padding:34px 44px 0"><div></div><a class="logo" href="index.html" aria-label="Minerva Pineda, home"><img src="img/logo.png" alt="Minerva Pineda monogram"></a><div class="mono nv" style="font-size:12px"><a href="index.html">home</a> · <a href="projects.html">projects</a> · <a href="about.html">about</a> · <a class="cur" href="contact.html">contact</a></div></div>
+<section class="pg"><div style="display:flex;justify-content:space-between;padding:34px 44px 0"><div></div><a class="logo" href="index.html" aria-label="Minerva Pineda, home"><img src="img/logo.png" alt="Minerva Pineda monogram"></a><div class="mono nv" style="font-size:12px"><a href="index.html">home</a> · <a href="projects.html">projects</a> · <a href="about.html">about</a> · <a href="tidbits.html">tidbits</a> · <a class="cur" href="contact.html">contact</a></div></div>
 <div style="display:flex;gap:110px;padding:120px 150px 0;align-items:center">
 <div style="width:520px">
 <div style="line-height:0"><img src="img/53da075309ba34577d5a4fd626454e8f.png" alt="let's connect" style="width:190px;height:34px"></div>
